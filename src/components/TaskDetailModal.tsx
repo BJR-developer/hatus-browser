@@ -140,7 +140,7 @@ export default function TaskDetailModal({ task, onClose }: TaskDetailModalProps)
       {/* Modal Container */}
       <div
         onClick={(e) => e.stopPropagation()}
-        className="bg-surface-container-lowest w-full max-w-[1024px] max-h-[921px] rounded-xl flex flex-col shadow-lg border border-outline-variant overflow-hidden cursor-default animate-scale-in"
+        className="bg-surface-container-lowest w-full max-w-[1024px] h-[90vh] max-h-[900px] rounded-xl flex flex-col shadow-lg border border-outline-variant overflow-hidden cursor-default animate-scale-in"
       >
         {/* Modal Header */}
         <header className="px-6 py-4 border-b border-outline-variant flex items-center justify-between bg-surface-bright flex-shrink-0">
@@ -194,7 +194,7 @@ export default function TaskDetailModal({ task, onClose }: TaskDetailModalProps)
         </header>
 
         {/* Modal Content (2 Columns) */}
-        <div className="flex-1 overflow-hidden flex flex-col md:flex-row h-[70vh]">
+        <div className="flex-1 overflow-y-auto md:overflow-hidden flex flex-col md:flex-row min-h-0">
           {/* Left Panel: Chat with Hatus Engine (60%) */}
           <div className="w-full md:w-[60%] flex flex-col border-r border-outline-variant bg-surface-bright h-full overflow-hidden">
             <div className="px-6 py-4 border-b border-outline-variant bg-surface-container-lowest flex-shrink-0">
